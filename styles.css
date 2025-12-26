@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    
+    background: linear-gradient(blue,black,purple);
+    min-height: 100; 
+    margin: 0; 
+    border-radius: 5px;
+    border-width:4px;
+    border-color: black;
+
+}
+.partdesign {
+    color:white;
+    text-align: center;
+    border-width: 5px;
+}
+.banner {
+    color: black;
+    background: linear-gradient(blue,white,silver);
+    text-align: center;
+    padding: 100px;
+    border-width: 5px;
+    border-color: black;
+    border-style: solid;
+}
+
+.paragraph1 {
+    background: linear-gradient(black,purple);
+    color: blanchedalmond;
+    border-style: solid;
+    border-radius: 5px;
+    border-width: 1px; 
+    padding: 20px;
+    text-align: center;
+    border-width: 5px;
+}
+.card1 {
+    gap : 10px;
+    border-style : solid;
+    border-width:30%;
+    color:white;
+    border-color: blue;
+    border-width: 10px;
+    padding: 50px;
+    border-radius: 10;
+}
+.card2 {
+    gap : 10px;
+    border-style : solid;
+    border-width:30%;
+    color:white;
+    border-color: blue;
+    border-width: 10px;
+    padding: 50px;
+    border-radius: 10;
+}
+.card3 {
+    gap : 10px;
+    border-style : solid;
+    border-width:30%;
+    color:white;
+    border-color: blue;
+    border-width: 10px;
+    padding: 50px;
+    border-radius: 10;
+}
+.card4 {
+    gap : 10px;
+    border-style : solid;
+    border-width:30%;
+    color:white;
+    border-color: blue;
+    border-width: 10px;
+    padding: 50px;
+    border-radius: 10;
+}
+.endbanner {
+    padding: 5%;
+    background-color: black;
+    color: white;
+    font-size: medium;
+}
